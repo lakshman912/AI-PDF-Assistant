@@ -1,0 +1,29 @@
+.stApp {
+    background-color: #f8fafc;
+    color: #111827;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #ffffff;
+}
+
+h1 {
+    color: #2563eb;
+    text-align: center;
+}
+
+.stChatMessage {
+    background: white;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+.stTextInput input {
+    border-radius: 10px;
+}
+
+.stButton button {
+    background: #2563eb;
+    color: white;
+    border-radius: 10px;
+}
